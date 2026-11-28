@@ -33,7 +33,7 @@ it('does not invent progress or confuse completed transfer with readiness', () =
   expect(componentRemainingSeconds({ id: 'browser', stage: 'downloading', receivedBytes: 25 })).toBeNull();
 });
 
-it('updates an open preparation panel in all eleven languages and keeps import retry available', async () => {
+it('updates an open preparation panel in all twelve languages and keeps import retry available', async () => {
   const host = document.createElement('div'); document.body.append(host);
   const root = createRoot(host), retry = vi.fn();
   function Notice() {

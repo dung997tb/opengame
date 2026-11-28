@@ -137,7 +137,7 @@ test('media example preserves setup and task continuation across supported langu
   assert.match(skill, /MCP handbook example \| \[Discovery and setup\]/);
 });
 
-test('asset naming scenario is localized in all eleven interface languages', () => {
+test('asset naming scenario is localized in all twelve interface languages', () => {
   const translations = JSON.parse(readFileSync(new URL('../studio/src/i18n/mcp-ui.json', import.meta.url), 'utf8'));
   const scenario = mcpScenarios.find(item => item.id === 'asset-naming')!;
   for (const locale of Object.values(translations) as Record<string, string>[]) {

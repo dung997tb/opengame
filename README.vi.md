@@ -446,7 +446,7 @@ Chia sẻ một mẫu game chơi được, một bộ kit thể loại minigame 
 | **Adapter phát hành nền tảng** | Script đóng gói, trình tạo manifest, hoặc danh sách kiểm tra nộp bài cho minigame & cổng web |
 | **Tích hợp Agent & mô hình** | Adapter cài đặt host hoặc hỗ trợ nhà cung cấp đa phương thức BYOK |
 
-[Đóng góp](CONTRIBUTING.md) · [Hướng dẫn kho chứa](AGENTS.md) · [Báo cáo vấn đề](https://github.com/nexu-io/opengame/issues)
+[Đóng góp](CONTRIBUTING.vi.md) · [Hướng dẫn kho chứa](AGENTS.md) · [Báo cáo vấn đề](https://github.com/nexu-io/opengame/issues)
 
 <a id="acknowledgements"></a>
 

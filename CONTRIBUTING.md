@@ -2,6 +2,8 @@
 
 [简体中文](CONTRIBUTING.zh-CN.md)
 
+[Tiếng Việt](CONTRIBUTING.vi.md)
+
 ## Start with one useful contribution
 
 Designers, creators, prompt authors and engineers are all welcome. The [OpenMotion Library](library/README.md) is the shared home for creative contributions; core production workflow changes remain in `skills/`.

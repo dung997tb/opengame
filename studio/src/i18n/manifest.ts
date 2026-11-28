@@ -10,6 +10,7 @@ export const languages = [
   { locale: 'pt-BR', label: 'Português (BR)' },
   { locale: 'it', label: 'Italiano' },
   { locale: 'tr', label: 'Türkçe' },
+  { locale: 'vi', label: 'Tiếng Việt' },
 ] as const;
 
 export type Locale = typeof languages[number]['locale'];
@@ -19,7 +20,7 @@ export type Translate = (message: string, values?: MessageValues, context?: stri
 export type Message = string | Partial<Record<Intl.LDMLPluralRule, string>>;
 
 export const NON_ENGLISH_LOCALES: readonly NonEnglishLocale[] = [
-  'zh-CN', 'ja', 'ko', 'de', 'fr', 'ru', 'es', 'pt-BR', 'it', 'tr',
+  'zh-CN', 'ja', 'ko', 'de', 'fr', 'ru', 'es', 'pt-BR', 'it', 'tr', 'vi',
 ];
 
 export const I18N_NAMESPACES = [

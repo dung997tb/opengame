@@ -10902,7 +10902,6 @@
     "Add reference files above to share with your Agent.": "Thêm tệp tham khảo ở trên để chia sẻ với Agent của bạn.",
     "Switch to step by step": "Chuyển sang từng bước",
     "{steps} steps · {skills} skills": "{steps} bước · {skills} kỹ năng",
-    "{count} steps · {skills} skills": "{count} bước · {skills} kỹ năng",
     "{count} versions": "{count} phiên bản",
     "Open {step} in step-by-step mode": "Mở {step} ở chế độ từng bước",
     "Hide parameters": "Ẩn tham số",
@@ -10991,7 +10990,6 @@
     "Workflow mode": "Chế độ quy trình",
     "Describe what you want this workflow to create…": "Mô tả nội dung bạn muốn quy trình này tạo…",
     "Copies concise metadata, attached Assets, and this workflow’s Skills for your Agent.": "Sao chép siêu dữ liệu ngắn gọn, Tài nguyên đính kèm và các Kỹ năng của quy trình này cho Agent của bạn.",
-    "Pick a workflow to build step by step with shared Assets, or copy its Skills to your Agent.": "Chọn một quy trình để xây dựng từng bước với Tài nguyên dùng chung, hoặc sao chép các Kỹ năng của nó cho Agent của bạn.",
     "Resize step panel": "Thay đổi kích thước bảng bước",
     "Examples": "Ví dụ",
     "Hide preview": "Ẩn bản xem trước",
@@ -11092,6 +11090,12 @@
     "Super Agent finished making the kit.": "Super Agent đã tạo xong bộ kit.",
     "Super Agent stopped before the kit was finished.": "Super Agent đã dừng trước khi bộ kit hoàn thành.",
     "Review in Super Agent": "Xem lại trong Super Agent",
-    "See the process": "Xem quá trình"
+    "See the process": "Xem quá trình",
+    "Create a complete package from one brief.": "Tạo một gói hoàn chỉnh từ một bản brief.",
+    "Let viewers interact right in the browser.": "Cho phép người xem tương tác ngay trong trình duyệt.",
+    "Give your launch a consistent look.": "Cho buổi ra mắt của bạn một diện mạo nhất quán.",
+    "Build a campaign around your offer.": "Xây dựng chiến dịch xoay quanh ưu đãi của bạn.",
+    "Keep your character consistent throughout the episode.": "Giữ nhân vật của bạn nhất quán xuyên suốt tập.",
+    "Workflow outputs": "Kết quả đầu ra của quy trình"
   }
 }

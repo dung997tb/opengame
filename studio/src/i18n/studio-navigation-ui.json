@@ -4016,9 +4016,6 @@
     "Community showcase": "Trưng bày cộng đồng",
     "Explore highlights": "Điểm nổi bật trong Khám phá",
     "Model details": "Chi tiết mô hình",
-    "Connect Claude Code": "Kết nối Claude Code",
-    "Direct an anime opening, freeze a splash or move the light across a product.": "Đạo diễn phần mở đầu anime, đóng băng một vệt nước bắn hoặc di chuyển ánh sáng ngang qua sản phẩm.",
-    "Design a character, lay out a two-ink gig poster or light a product portrait.": "Thiết kế một nhân vật, bố cục poster buổi diễn hai mực hoặc chiếu sáng chân dung sản phẩm.",
     "Fly over a floating city": "Bay qua thành phố lơ lửng",
     "Open on a floating city at sunset. Track a flock of birds past the rooftops as the clouds drift below, in a hand-painted anime style.": "Mở đầu với một thành phố lơ lửng lúc hoàng hôn. Theo dõi một đàn chim bay qua các mái nhà khi mây trôi bên dưới, theo phong cách anime vẽ tay.",
     "Paint an anime character": "Vẽ một nhân vật anime",
@@ -4262,6 +4259,21 @@
     "Subject meets atmosphere": "Chủ thể gặp bầu không khí",
     "Combine the subject from Image 1 with the dramatic lighting and backdrop of Image 2 into one cohesive editorial shot.": "Kết hợp chủ thể từ Hình 1 với ánh sáng kịch tính và phông nền của Hình 2 thành một cảnh quay biên tập thống nhất.",
     "Blend character and environment": "Trộn nhân vật và môi trường",
-    "Place the figure from Image 1 into the lunar landscape from Image 2 with matching rim light and shadows.": "Đặt nhân vật từ Hình 1 vào phong cảnh Mặt Trăng từ Hình 2 với ánh sáng viền và bóng khớp nhau."
+    "Place the figure from Image 1 into the lunar landscape from Image 2 with matching rim light and shadows.": "Đặt nhân vật từ Hình 1 vào phong cảnh Mặt Trăng từ Hình 2 với ánh sáng viền và bóng khớp nhau.",
+    "Play now (Explore game)": "Chơi ngay",
+    "Connect OpenDesign MCP": "Kết nối OpenDesign MCP",
+    "Create cinematic video.": "Tạo video điện ảnh.",
+    "Create and edit images.": "Tạo và chỉnh sửa hình ảnh.",
+    "Library": "Thư viện",
+    "View prompt": "Xem prompt",
+    "View examples": "Xem ví dụ",
+    "Game templates": "Mẫu game",
+    "Featured studios": "Studio nổi bật",
+    "Game leaderboards": "Bảng xếp hạng game",
+    "Money-making games": "Game kiếm tiền",
+    "For players": "Cho người thích chơi",
+    "For creators": "Cho người sáng tạo",
+    "OpenAds": "Studio quảng cáo",
+    "Ads Studio": "Studio quảng cáo"
   }
 }

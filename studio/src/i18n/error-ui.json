@@ -818,6 +818,10 @@
     "Content has changed. This step cannot be undone.": "Nội dung đã thay đổi. Không thể hoàn tác bước này.",
     "Content has changed. This step cannot be redone.": "Nội dung đã thay đổi. Không thể làm lại bước này.",
     "Supported image formats: PNG, JPG/JPEG, WebP, GIF and AVIF.": "Định dạng hình ảnh được hỗ trợ: PNG, JPG/JPEG, WebP, GIF và AVIF.",
-    "Switching projects. Please try again shortly.": "Đang chuyển dự án. Vui lòng thử lại sau ít phút."
+    "Switching projects. Please try again shortly.": "Đang chuyển dự án. Vui lòng thử lại sau ít phút.",
+    "This page ran into a problem": "Trang này đã gặp sự cố",
+    "Logs are redacted and stay on your device. Still stuck? Send us the ZIP on {platform}.": "Nhật ký đã được ẩn thông tin nhạy cảm và chỉ lưu trên thiết bị của bạn. Vẫn chưa xử lý được? Hãy gửi ZIP cho chúng tôi trên {platform}.",
+    "Join us on {platform}": "Tham gia cùng chúng tôi trên {platform}",
+    "Service busy · retrying automatically…": "Dịch vụ đang bận · đang tự động thử lại…"
   }
 }

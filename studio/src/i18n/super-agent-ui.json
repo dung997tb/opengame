@@ -14518,6 +14518,22 @@
     "Conversations": "Cuộc trò chuyện",
     "Agent session was interrupted. Send a message to continue.": "Phiên Agent đã bị gián đoạn. Hãy gửi một tin nhắn để tiếp tục.",
     "Agent interrupted the turn before finishing. Click Continue to resume.": "Agent đã ngắt lượt trước khi hoàn thành. Nhấp Tiếp tục để tiếp tục lại.",
-    "Server restarted while the Agent was running. Click Continue to resume from where it left off.": "Máy chủ đã khởi động lại trong khi Agent đang chạy. Nhấn Continue để tiếp tục từ chỗ nó dừng lại."
+    "Server restarted while the Agent was running. Click Continue to resume from where it left off.": "Máy chủ đã khởi động lại trong khi Agent đang chạy. Nhấn Continue để tiếp tục từ chỗ nó dừng lại.",
+    "Live tuning": "Tinh chỉnh trực tiếp",
+    "Tuning": "Tinh chỉnh",
+    "Feel presets": "Preset cảm giác game",
+    "All {count} params": "Tất cả {count} tham số",
+    "Save ({count})": "Lưu ({count})",
+    "Saved": "Đã lưu",
+    "Saved feel tuning": "Đã lưu tinh chỉnh cảm giác game",
+    "Applied live tuning": "Đã áp dụng tinh chỉnh trực tiếp",
+    "Saved tuning.json without reloading the game": "Đã lưu tuning.json mà không tải lại game",
+    "Restored saved tuning parameters": "Đã khôi phục tham số tinh chỉnh đã lưu",
+    "Close tuning drawer": "Đóng ngăn tinh chỉnh",
+    "All tuning parameters": "Tất cả tham số tinh chỉnh",
+    "Live game tuning": "Tinh chỉnh game trực tiếp",
+    "Loading tuning parameters…": "Đang tải tham số tinh chỉnh…",
+    "No tuning.json parameters found for this game.": "Không tìm thấy tham số tuning.json nào cho game này.",
+    "Live feel tuning applied": "Đã áp dụng tinh chỉnh cảm giác game trực tiếp"
   }
 }

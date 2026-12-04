@@ -23,7 +23,7 @@ test('every capability and benefit has a real shared icon', () => {
 
 test('review comments and their handbook scenario are localized across all interface languages', () => {
   const translations = JSON.parse(readFileSync(new URL('../studio/src/i18n/review-ui.json', import.meta.url), 'utf8'));
-  assert.equal(Object.keys(translations).length, 10);
+  assert.equal(Object.keys(translations).length, 11);
   const keys = Object.keys(translations['zh-CN']).sort();
   const scenario = mcpScenarios.find(item => item.id === 'review-comments')!;
   for (const [language, values] of Object.entries(translations) as [string, Record<string, string>][]) {

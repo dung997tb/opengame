@@ -63,7 +63,7 @@ it('updates an open preparation panel in all twelve languages and keeps import r
       expect(document.body.textContent).toContain(translate(locale, 'Files waiting for import: {count}', { count: 2 }));
       expect(document.body.textContent).toContain('ENOSPC /cache/original');
     }
-    await act(async () => [...host.querySelectorAll('button')].find(b => b.textContent === translate('tr', 'Continue import'))!.click());
+    await act(async () => [...host.querySelectorAll('button')].find(b => b.textContent === translate(languages[languages.length - 1].locale, 'Continue import'))!.click());
     expect(retry).toHaveBeenCalledOnce();
   } finally { act(() => root.unmount()); host.remove(); }
 });
